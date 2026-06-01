@@ -1,0 +1,19 @@
+const User = require("./User");
+const Resistance = require("./Resistance");
+const Cardio = require("./Cardio");
+const UserProfile = require("./UserProfile");
+const TrainerProfile = require("./TrainerProfile");
+const WorkoutProgram = require("./WorkoutProgram");
+const Appointment = require("./Appointment");
+const Review = require("./Review");
+const Nutrition = require("./Nutrition");
+const Message = require("./Message");
+const Notification = require("./Notification");
+const Transaction = require("./Transaction");
+const Invoice = require("./Invoice");
+const Earnings = require("./Earnings");
+const Withdrawal = require("./Withdrawal");
+const Dispute = require("./Dispute");
+const Reminder = require("./Reminder");
+
+module.exports = { User, Resistance, Cardio, UserProfile, TrainerProfile, WorkoutProgram, Appointment, Review, Nutrition, Message, Notification, Transaction, Invoice, Earnings, Withdrawal, Dispute, Reminder };

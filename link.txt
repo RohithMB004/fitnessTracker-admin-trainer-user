@@ -1,0 +1,16 @@
+ip: 203.57.85.59:3001
+
+admin
+-----
+Email: admin@gmail.com
+password: admin123
+
+trainer
+-------
+Email: trainer@gmail.com
+password: trainer123
+
+user
+----
+Email: user@test.com
+password: test123
